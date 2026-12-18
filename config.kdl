@@ -203,11 +203,11 @@ layout {
     border {
         // The settings are the same as for the focus ring.
         // If you enable the border, you probably want to disable the focus ring.
-         off
+         
 
-        width 4
-        active-color "#ffc87f"
-        inactive-color "#505050"
+        width 0.5
+        active-color "#b3b3b3"
+        inactive-color "#9c9c9c"
 
         // Color of the border around windows that request your attention.
         urgent-color "#9b0000"
@@ -677,3 +677,10 @@ environment {
 window-rule {
     open-maximized false
 }
+
+
+
+
+//window-rule {
+//    open-floating true
+//}
